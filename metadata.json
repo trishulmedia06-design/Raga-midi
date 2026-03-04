@@ -1,0 +1,7 @@
+{
+  "name": "Remix: RagaMidi - AI Neural Vocal \u0026 Sitar Plugin",
+  "description": "A world-class AI-powered Indian classical raga composer featuring neural vocal synthesis (Kishore/Rafi models), Sitar lead generation, and DAW-ready MIDI exports.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
